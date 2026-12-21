@@ -1,0 +1,13 @@
+{
+  "Nickname": "Bijin Continuity",
+  "Visibility": "Visible",
+  "OneLineDescription": "Keep Bijin faces when equipment or AI plugins win the same actor.",
+  "LongDescription": "AI-generated Skyrim Special Edition patcher. Reads enabled NPC overrides, preserves unrelated fields and skips ambiguous conflicts. See the README for compatibility and testing.",
+  "PreferredAutoVersioning": "Default",
+  "RequiredMods": [
+    "Bijin AIO.esp"
+  ],
+  "TargetedReleases": [
+    "SkyrimSE"
+  ]
+}
